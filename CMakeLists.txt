@@ -14,8 +14,6 @@ target_include_directories(
 
 target_compile_features(safe_math INTERFACE cxx_std_20)
 
-install_compile_features(safe_math INTERFACE cxx_std_20)
-
 install(DIRECTORY include/ DESTINATION include)
 install(TARGETS safe_math EXPORT safe_mathTargets)
 install(EXPORT safe_mathTargets NAMESPACE safe_math:: 
