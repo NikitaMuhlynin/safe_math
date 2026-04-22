@@ -91,7 +91,7 @@ namespace safe_math {
         if (current_exponent < 0)
             return make_result(0, ERROR_NEGATIVE_EXPONENT);
         
-        while (current_exponent < 0) {
+        while (current_exponent > 0) {
             if (current_exponent % 2 != 0) {
                 Result multiplication = multiply(result, current_base);
                 
