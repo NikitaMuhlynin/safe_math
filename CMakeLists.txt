@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project(safe_math VERSION 1.0.0 LANGUAGES CXX)
+project(safe_math VERSION 2.0.0 LANGUAGES CXX)
 
 add_library(safe_math INTERFACE)
 add_library(safe_math::safe_math ALIAS safe_math)

@@ -54,7 +54,7 @@ public:
 
         while (current_exponent > 0) {
             if (current_exponent % 2 != 0) 
-                long long result = multiply(result, current_base);
+                result = multiply(result, current_base);
             
             current_exponent /= 2;
 
